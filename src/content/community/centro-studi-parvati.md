@@ -28,6 +28,6 @@ On Saturday, December 19, 2026, from 10:00 AM to 5:00 PM, Centro Studi Parvati's
 
 The Center invites the whole Agni Yoga community to join in thought and spirit by meditating on this passage:
 
-> "If a very simple man should ask you the purpose of the Teaching, say, 'That you may live happily.' He should not be overwhelmed by too complicated considerations. Let his entire being be filled with the realization that the whole Teaching is concerned with improving his life. The understanding of responsibility will come later. First—proclaim the joy and betterment of life." —*Agni Yoga*, § 65
+> "If a very simple man should ask you the purpose of the Teaching, say, 'That you may live happily.' He should not be overwhelmed by too complicated considerations. Let his entire being be filled with the realization that the whole Teaching is concerned with improving his life. The understanding of responsibility will come later. First—proclaim the joy and betterment of life." —*Agni Yoga*, § 65
 
 ![Poster in Italian for the Cerimonia dell'Agni Yoga (Agni Yoga Celebration) of Centro Studi Parvati: a golden flame rising among snow-capped mountains under a violet sky, with the event details—Saturday, December 19, 2026, 10:00–17:00, and the theme "Che la gioia accompagni la nostra azione" (May joy accompany our actions).](/assets/images/uploads/centro-studi-parvati-celebration-2026.webp)
