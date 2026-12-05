@@ -24,9 +24,9 @@ metaDescription: "Upcoming gatherings, recent announcements, and community updat
       <div class="card">
         <span class="card-tag">{{ item.data.tag }}</span>
         <h2>{{ item.data.title }}</h2>
-        <p>{{ item.data.summary }}</p>
+        <p>{{ item.data.summary | inlineMarkdown | safe }}</p>
         <div class="card-date">
-          {% if item.data.date_label %}<time datetime="{{ item.data.date | htmlDateString }}">{{ item.data.date_label }}</time>{% endif %}
+          {% if item.data.date_label %}<time datetime="{{ (item.data.event_date or item.data.date) | htmlDateString }}">{{ item.data.date_label }}</time>{% endif %}
           {% if item.data.link %} &middot; <a href="{{ item.data.link }}" target="_blank" rel="noopener" style="color:var(--accent);">{{ item.data.link_text if item.data.link_text else "Details →" }}</a>{% endif %}
         </div>
       </div>

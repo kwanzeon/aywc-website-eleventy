@@ -20,7 +20,7 @@ Static site built with **Eleventy 3.x** and **Nunjucks** templates, hosted on **
 
 - `src/_data/*.json` — global site data available in all templates as top-level variables (`site`, `home`, `about`)
 - `src/content/{news,community,resources}/*.md` — CMS-managed Markdown collections with YAML front matter
-- `.eleventy.js` — registers five collections (`news` sorted by `date` descending; `community`, `communityPages`, `studyGroups`, and `resources` sorted by `order`), two filters (`limit`, `htmlDateString`), and passthrough copies for `src/assets/` and `admin/`
+- `.eleventy.js` — registers five collections (`news` ordered upcoming events by `event_date` soonest first, then undated/ongoing items by `date` descending, then past events; `community`, `communityPages`, `studyGroups`, and `resources` sorted by `order`), three filters (`limit`, `htmlDateString`, `inlineMarkdown` for `**bold**` in News summaries), and passthrough copies for `src/assets/` and `admin/`
 - `src/_includes/base.njk` — single shared layout; all pages set `layout: base.njk` and `navPage` for active nav highlighting
 - `src/community/entry.njk` — pagination template that generates one page per community entry with `has_page: true` (the `communityPages` collection)
 - `src/assets/js/` — all client-side JS lives here as external files (`site.js` nav toggle, `identity-redirect.js` Netlify Identity token forwarder, `community.js` filters + accordion, `forum.js` Discourse topics + accordion, `seed-thoughts.js`). The CSP in `netlify.toml` has no `'unsafe-inline'` for scripts, so do NOT add inline `<script>` blocks or `onclick=` attributes to templates — they will be blocked in production.
