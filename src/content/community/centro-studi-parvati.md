@@ -22,6 +22,14 @@ The Center values dialogue, Beauty, Culture, conscious development, and service 
 
 Based in Turin, Italy, Centro Studi Parvati welcomes opportunities for exchange and collaboration with students, study groups, and organizations within the international Agni Yoga community.
 
+## The Birth of the Amrita Group
+
+December 5, 2026, marked a special occasion for Centro Studi Parvati. Two study groups, both having journeyed through the Teachings of *Infinity*, came together to form a new group named **Amrita**, which will now embark on the study of *Hierarchy*. The birth of this new group represents a convergence of experiences, aspirations, and energies, united in a renewed commitment to a common spiritual journey.
+
+The Center shares the birth of the Amrita Group with the wider Agni Yoga World Community as a living expression of unity, cooperation, and the creative power of collective spiritual work:
+
+> "May our shared aspiration continue to weave a living network of hearts in service of the Common Good." —Centro Studi Parvati
+
 ## Year-End Agni Yoga Celebration
 
 On Saturday, December 19, 2026, from 10:00 AM to 5:00 PM, Centro Studi Parvati's study groups gather for their annual Agni Yoga Celebration on the theme "May joy accompany our actions." Each participant offers the group a passage from the Agni Yoga book they are currently studying, with a personal reflection on joy in action.
